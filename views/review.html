@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratea – Write Review</title>
+    <link rel="stylesheet" href="../styling/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <!-- <h1 class="logo">ratea</h1> -->
+        <img class="header-logo" src="../styling/Jpeg/logo ratea 1,0.png" alt="logo">
+        <ul class="nav-links">
+            <li><a href="index.html">Discover</a></li>
+            <li><a href="favourites.html">Favorites</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a class="active" href="review.html">Write Review</a></li>
+        </ul>
+        <a class="logout-btn" href="login.html">Logout</a>
+    </nav>
+
+    <!-- WRITE REVIEW SECTION -->
+    <div class="review-page-container">
+        <div class="review-container">
+            <h2>Write a Review</h2>
+            <p class="review-subtitle">Share your thoughts about a tea</p>
+
+            <form class="review-form">
+                
+                <!-- TEA SELECTION -->
+                <select id="tea-select" name="tea">
+                    <option value="">Choose a tea...</option>
+                    <option value="green-tea">Green Tea</option>
+                    <option value="rooibos">Rooibos</option>
+                    <option value="earl-grey">Earl Grey</option>
+                    <option value="ginger-tea">Ginger Tea</option>
+                    <option value="yellow-tea">Yellow Tea</option>
+                    <option value="chai">Chai Tea</option>
+                    <option value="matcha">Matcha</option>
+                    <option value="white-tea">White Tea</option>
+                    <option value="blueberry">Blueberry Tea</option>
+                    <option value="licorice">Licorice Tea</option>
+                </select>
+
+                <!-- RATING -->
+                <div class="star-rating-container">
+                    <label class="rating-label">Rating</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="5">
+                        <label for="star5" class="star">★</label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4" class="star">★</label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3" class="star">★</label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2" class="star">★</label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1" class="star">★</label>
+                    </div>
+                </div>
+
+                <!-- TASTING NOTE -->
+                <textarea id="tasting-note" name="tasting-note" rows="5" placeholder="Describe the taste, aroma, and your experience..."></textarea>
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="auth-btn">Submit Review</button>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
+
